@@ -1,0 +1,17 @@
+<Solution>
+    <Folder Name="/src/"/>
+    <Folder Name="/src/BuildingBlocks/">
+        <Project Path="src/BuildingBlocks/EventBus.Messages/EventBus.Messages.csproj"/>
+    </Folder>
+    <Folder Name="/src/Services/">
+        <Project Path="src/ApiGateway/ApiGateway.csproj"/>
+        <Project Path="src/Services/Notification.API/Notification.API.csproj"/>
+        <Project Path="src/Services/Order.API/Order.API.csproj"/>
+        <Project Path="src/Services/Stock.API/Stock.API.csproj"/>
+    </Folder>
+    <Folder Name="/tests/">
+        <Project Path="tests/Notification.API.Tests/Notification.API.Tests.csproj"/>
+        <Project Path="tests/Order.API.Tests/Order.API.Tests.csproj"/>
+        <Project Path="tests/Stock.API.Tests/Stock.API.Tests.csproj"/>
+    </Folder>
+</Solution>
